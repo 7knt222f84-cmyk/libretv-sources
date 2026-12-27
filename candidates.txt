@@ -1,0 +1,10 @@
+# 候选点播接口清单：一行一个，以 # 开头的行会被忽略
+# 格式一（推荐）：源名字|https://example.com/api.php/provide/vod
+# 格式二（只填地址）：https://example.com/api.php/provide/vod
+#
+# 说明：这里需要你自己维护候选清单。脚本只负责测活、过滤、
+# 生成 sources.json，不会内置任何第三方采集站地址。
+#
+# 下面两行是格式示例，保持注释即可：
+# 示例源A|https://example.com/api.php/provide/vod
+# https://example.org/api.php/provide/vod
